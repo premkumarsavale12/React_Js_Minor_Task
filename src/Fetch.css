@@ -1,0 +1,15 @@
+h1 {
+    color: red;
+    text-align: center;
+}
+
+.crud {
+    max-width: 400px;
+    margin: auto;
+    padding: 10px;
+    color: black;
+    background-color: lightblue;
+    border: 2px solid red;
+    margin-top: 10px;
+
+}

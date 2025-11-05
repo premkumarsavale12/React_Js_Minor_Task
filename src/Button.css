@@ -1,0 +1,13 @@
+.btn {
+    width: 100px;
+    height: 30px;
+    font-size: medium;
+    color: black;
+    justify-content: center;
+     margin: 10px;
+}
+
+.Container{
+     text-align: center;
+  
+}
